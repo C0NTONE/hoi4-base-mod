@@ -1,0 +1,32 @@
+# Automatically detect text files
+* text=auto
+
+# Paradox scripts and configuration
+*.txt text eol=lf
+*.mod text eol=lf
+*.gfx text eol=lf
+*.gui text eol=lf
+*.asset text eol=lf
+*.lua text eol=lf
+*.yml text eol=lf
+
+# Documentation
+*.md text eol=lf
+
+# Graphics
+*.dds binary
+*.tga binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.bmp binary
+*.psd binary
+
+# Audio
+*.ogg binary
+*.wav binary
+*.mp3 binary
+
+# Models and animations
+*.mesh binary
+*.anim binary

@@ -1,0 +1,31 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backups
+*.bak
+*.tmp
+
+# Generated logs
+*.log
+
+# Distribution archives
+*.zip
+*.7z
+*.rar
+
+# Python tooling
+__pycache__/
+*.pyc
+.venv/
